@@ -1,0 +1,166 @@
+/* =====================
+   GLOBAL STYLES
+===================== */
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #111;
+  background-color: #fff;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  color: #000;
+}
+
+p {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* =====================
+   HEADER + NAVBAR
+===================== */
+header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.navbar a {
+  color: #000;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #ffcc00; /* gold accent */
+}
+
+/* =====================
+   BUTTONS
+===================== */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: #ffcc00;
+  color: #000;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #e6b800;
+}
+
+.btn-outline-dark {
+  border: 2px solid #000;
+  color: #000;
+  background: transparent;
+}
+
+.btn-outline-dark:hover {
+  background: #000;
+  color: #fff;
+}
+
+.btn-success {
+  background: #28a745;
+  color: #fff;
+}
+
+.btn-success:hover {
+  background: #218838;
+}
+
+/* =====================
+   HERO SECTION
+===================== */
+.hero {
+  padding: 6rem 2rem;
+  text-align: center;
+  background: #f9f9f9;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* =====================
+   SECTIONS
+===================== */
+section {
+  padding: 4rem 2rem;
+}
+
+.bg-light {
+  background: #f9f9f9;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* =====================
+   FOOTER
+===================== */
+footer {
+  background: #929090;
+  color: #fff;
+  text-align: center;
+  padding: 2rem;
+  margin-top: 3rem;
+}
+
+footer a {
+  color: #ffcc00;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+  }
+
+  section {
+    padding: 3rem 1rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}

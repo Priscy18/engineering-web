@@ -1,0 +1,122 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<!-- Hero Section -->
+<section class="text-center py-5 bg-light" data-aos="zoom-in">
+  <h1 class="display-5 fw-bold">Careers at Moore Engineering</h1>
+  <p class="lead">Join a team that’s building the future of infrastructure, innovation, and design.</p>
+</section>
+
+<!-- Work Culture & Philosophy -->
+<section class="row my-5 align-items-center">
+  <div class="col-md-6" data-aos="fade-right">
+    <h2>Why Work With Us?</h2>
+    <p>At Moore Engineering, we believe people are our greatest asset. Our diverse and talented team of engineers, architects, and project managers work in a culture of collaboration, continuous learning, and impact.</p>
+    <ul>
+      <li>Challenging and meaningful projects</li>
+      <li>Supportive leadership and mentorship</li>
+      <li>Room for growth, creativity, and innovation</li>
+    </ul>
+  </div>
+  <div class="col-md-6" data-aos="fade-left">
+    <img src="{{ url_for('static', filename='images/download.jpg') }}" class="img-fluid rounded shadow-sm" alt="Engineering team at work">
+  </div>
+</section>
+
+<!-- Open Positions -->
+<section class="my-5" data-aos="fade-up">
+  <h2 class="text-center mb-4">Current Openings</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Civil Engineer</h5>
+          <p class="card-text">Design, plan, and oversee construction and maintenance of infrastructure projects.</p>
+          <ul>
+            <li>2+ years experience</li>
+            <li>Proficient in AutoCAD, Civil 3D</li>
+            <li>Bachelor's in Civil Engineering</li>
+          </ul>
+          <a href="{{ url_for('contact') }}" class="btn btn-outline-primary btn-sm">Apply Now</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Architectural Designer</h5>
+          <p class="card-text">Conceptualize and produce architectural drawings for residential and commercial projects.</p>
+          <ul>
+            <li>2+ years experience</li>
+            <li>Strong in Revit, SketchUp</li>
+            <li>Bachelor's in Architecture</li>
+          </ul>
+          <a href="{{ url_for('contact') }}" class="btn btn-outline-primary btn-sm">Apply Now</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Project Manager</h5>
+          <p class="card-text">Oversee timelines, budgets, and deliverables across multi-disciplinary engineering projects.</p>
+          <ul>
+            <li>2+ years experience</li>
+            <li>PMP Certification preferred</li>
+            <li>Strong communication & leadership</li>
+          </ul>
+          <a href="{{ url_for('contact') }}" class="btn btn-outline-primary btn-sm">Apply Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Benefits -->
+<section class="bg-light py-5 mt-5" data-aos="fade-up">
+  <div class="text-center mb-4">
+    <h2>Employee Benefits</h2>
+    <p>We care about your well-being and success — inside and outside of work.</p>
+  </div>
+  <div class="row text-center g-4">
+    <div class="col-md-3">
+      <div class="p-3 border rounded bg-white shadow-sm h-100">
+        <i class="fas fa-heartbeat fa-2x text-danger mb-2"></i>
+        <h6>Health Insurance</h6>
+        <p>Comprehensive medical coverage for you and your family.</p>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="p-3 border rounded bg-white shadow-sm h-100">
+        <i class="fas fa-chalkboard-teacher fa-2x text-success mb-2"></i>
+        <h6>Learning & Training</h6>
+        <p>Access to courses, workshops, and paid certifications.</p>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="p-3 border rounded bg-white shadow-sm h-100">
+        <i class="fas fa-clock fa-2x text-warning mb-2"></i>
+        <h6>Flexible Schedules</h6>
+        <p>Support for hybrid work and flex hours on approved roles.</p>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="p-3 border rounded bg-white shadow-sm h-100">
+        <i class="fas fa-plane fa-2x text-primary mb-2"></i>
+        <h6>Travel Opportunities</h6>
+        <p>Regional and international projects offer travel exposure.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="text-center my-5" data-aos="zoom-in">
+  <h2>Start Your Career With Us</h2>
+  <p>Looking for a company that values your growth and creativity? You're at the right place.</p>
+  <a href="{{ url_for('contact') }}" class="btn btn-success btn-lg">Send Your Resume</a>
+</section>
+
+{% endblock %}
